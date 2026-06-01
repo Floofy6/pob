@@ -50,7 +50,7 @@
     "test": "pnpm run --dir '../..' test -- '@pob/version'"
   },
   "dependencies": {
-    "commander": "14.0.3",
+    "commander": "15.0.0",
     "conventional-changelog-conventionalcommits": "9.3.1",
     "conventional-changelog-preset-loader": "5.0.0",
     "conventional-changelog-writer": "8.4.0",
